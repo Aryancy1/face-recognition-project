@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+attendance.csv
+face_model.h5
+dataset/
+.env
